@@ -22,9 +22,9 @@ export default function Footer() {
           © 2026 TALK by Digital Insights · Todos los derechos reservados
         </p>
         <div className="flex gap-4 text-slate-600 text-sm">
-          {/* <Link href="/admin" className="hover:text-slate-400 transition-colors">
-            Admin
-          </Link> */}
+          <Link href="/politica-de-privacidad" className="hover:text-slate-400 transition-colors">
+            Política de privacidad
+          </Link>
         </div>
       </div>
     </footer>
